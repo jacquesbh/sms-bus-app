@@ -1,0 +1,69 @@
+<resources>
+    <string name="app_name">SMS Bus</string>
+    <string name="home_intro">Achetez vos tickets en un clic. Choisissez un bus, le nombre de tickets, et lenvoi se fait automatiquement vers %1$s.</string>
+    <string name="pill_sms_paid">SMS payant</string>
+    <string name="pill_no_account">Sans compte</string>
+    <string name="pill_fast">Rapide</string>
+
+    <string name="section_favorites">Favoris</string>
+    <string name="section_all_buses">Tous les bus</string>
+
+    <string name="menu_title">Menu</string>
+    <string name="menu_legal">Mentions legales</string>
+    <string name="menu_privacy">Donnees personnelles</string>
+    <string name="menu_about">A propos</string>
+    <string name="menu_faq">FAQ</string>
+
+    <string name="permission_prompt">Autorisez lenvoi et la reception de SMS pour acheter vos tickets.</string>
+    <string name="permission_button">Autoriser</string>
+
+    <string name="error_sms_send">Echec denvoi du SMS.</string>
+
+    <string name="tickets_title">Tickets recus</string>
+    <string name="tickets_empty">Aucun ticket recu pour le moment.</string>
+    <string name="tickets_swipe_hint">Faites glisser pour voir tous les tickets</string>
+    <string name="tickets_remove_hint">Glissez vers le haut pour supprimer un ticket</string>
+    <string name="ticket_bus_label">Bus %1$s</string>
+    <string name="ticket_sms_fallback">Ticket SMS</string>
+    <string name="widget_empty">Aucun favori pour le moment.</string>
+
+    <string name="ticket_viewer_title">Tickets</string>
+    <string name="ticket_present_hint">Presentez ce ticket au conducteur</string>
+
+    <string name="notification_prev">Precedent</string>
+    <string name="notification_next">Suivant</string>
+    <string name="notification_valid_until">Valide jusqua %1$s</string>
+
+    <string name="nav_back">Retour</string>
+
+    <string name="sheet_title">Bus %1$s</string>
+    <string name="sheet_favorite_label">Favori</string>
+    <string name="sheet_destination_title">Choisissez la destination</string>
+    <string name="sheet_quantity_title">Nombre de tickets</string>
+    <string name="sheet_quantity_max">Max %1$d par envoi</string>
+    <string name="sheet_send_button">Envoyer les SMS</string>
+    <string name="sheet_permission_button">Autoriser les SMS</string>
+
+    <string name="info_legal_title">Mentions legales</string>
+    <string name="info_legal_body">Cette application envoie des SMS depuis votre telephone vers un numero court pour acheter des tickets. Elle ne facture rien et ne traite aucun paiement.</string>
+    <string name="info_privacy_title">Donnees personnelles</string>
+    <string name="info_privacy_body">Aucune donnee personnelle nest envoyee. Les favoris et tickets sont stockes localement sur votre appareil.</string>
+    <string name="info_about_title">A propos</string>
+    <string name="info_about_body">SMS Bus a ete concue pour simplifier achat de tickets par SMS. Elle automatise le message et affiche les reponses en grand format pour le controle.</string>
+
+    <string name="faq_title">FAQ</string>
+    <string name="faq_q1">Combien de temps le ticket est-il valide ?</string>
+    <string name="faq_a1">Le ticket est valable 1 heure a partir de la reception du SMS.</string>
+    <string name="faq_q2">Que fait application exactement ?</string>
+    <string name="faq_a2">Elle compose et envoie automatiquement le SMS dachat, puis affiche la reponse.</string>
+    <string name="faq_q3">Puis-je retrouver mes anciens tickets ?</string>
+    <string name="faq_a3">Oui, ils restent visibles dans application tant que vous ne les supprimez pas.</string>
+    <string name="faq_q4">Qui paye les tickets ?</string>
+    <string name="faq_a4">Le ticket est paye par utilisateur via son forfait telephonique.</string>
+    <string name="faq_q5">Comment sont factures les tickets ?</string>
+    <string name="faq_a5">Le SMS est facture par votre operateur, selon les tarifs du numero court.</string>
+    <string name="faq_q6">Comment nous contacter ?</string>
+    <string name="faq_a6">Contact: contact@smsbus.app</string>
+
+    <string name="language_label">Langue</string>
+</resources>

@@ -1,0 +1,67 @@
+<resources>
+    <string name="app_name">SMS Bus</string>
+    <string name="home_intro">Compra biglietti con un tocco. Scegli un bus, la quantita, e il SMS viene inviato automaticamente a %1$s.</string>
+    <string name="pill_sms_paid">SMS a pagamento</string>
+    <string name="pill_no_account">Senza account</string>
+    <string name="pill_fast">Veloce</string>
+
+    <string name="section_favorites">Preferiti</string>
+    <string name="section_all_buses">Tutti i bus</string>
+
+    <string name="menu_title">Menu</string>
+    <string name="menu_legal">Note legali</string>
+    <string name="menu_privacy">Dati personali</string>
+    <string name="menu_about">Info</string>
+    <string name="menu_faq">FAQ</string>
+
+    <string name="permission_prompt">Consenti invio e ricezione di SMS per comprare i biglietti.</string>
+    <string name="permission_button">Consenti</string>
+
+    <string name="error_sms_send">Invio SMS non riuscito.</string>
+
+    <string name="tickets_title">Biglietti ricevuti</string>
+    <string name="tickets_empty">Nessun biglietto per ora.</string>
+    <string name="tickets_swipe_hint">Scorri per vedere tutti i biglietti</string>
+    <string name="tickets_remove_hint">Scorri in alto per rimuovere un biglietto</string>
+    <string name="ticket_bus_label">Bus %1$s</string>
+    <string name="ticket_sms_fallback">Biglietto SMS</string>
+    <string name="widget_empty">Nessun preferito.</string>
+
+    <string name="ticket_viewer_title">Biglietti</string>
+    <string name="ticket_present_hint">Mostra questo biglietto al conducente</string>
+
+    <string name="sheet_title">Bus %1$s</string>
+    <string name="sheet_favorite_label">Preferito</string>
+    <string name="sheet_destination_title">Scegli destinazione</string>
+    <string name="sheet_quantity_title">Numero di biglietti</string>
+    <string name="sheet_quantity_max">Max %1$d per invio</string>
+    <string name="sheet_send_button">Invia SMS</string>
+    <string name="sheet_permission_button">Consenti SMS</string>
+
+    <string name="info_legal_title">Note legali</string>
+    <string name="info_legal_body">Questa app invia SMS dal tuo telefono a un numero corto per acquistare biglietti. Non addebita nulla e non gestisce pagamenti.</string>
+    <string name="info_privacy_title">Dati personali</string>
+    <string name="info_privacy_body">Nessun dato personale viene inviato. Preferiti e biglietti sono salvati localmente sul dispositivo.</string>
+    <string name="info_about_title">Info</string>
+    <string name="info_about_body">SMS Bus semplifica acquisto di biglietti via SMS. Automatizza il messaggio e mostra la risposta a schermo intero.</string>
+
+    <string name="faq_title">FAQ</string>
+    <string name="faq_q1">Quanto tempo e valido il biglietto SMS?</string>
+    <string name="faq_a1">Il biglietto e valido per 1 ora dalla ricezione del SMS.</string>
+    <string name="faq_q2">Cosa fa esattamente la app?</string>
+    <string name="faq_a2">Formatta e invia il SMS di acquisto e mostra la risposta.</string>
+    <string name="faq_q3">Posso recuperare vecchi biglietti?</string>
+    <string name="faq_a3">Si, restano visibili nella app finche non li rimuovi.</string>
+    <string name="faq_q4">Chi paga i biglietti?</string>
+    <string name="faq_a4">Lutente paga tramite il proprio piano telefonico.</string>
+    <string name="faq_q5">Come vengono addebitati i biglietti?</string>
+    <string name="faq_a5">Il SMS e fatturato dal tuo operatore secondo la tariffa del numero corto.</string>
+    <string name="faq_q6">Come contattarci?</string>
+    <string name="faq_a6">Contatto: contact@smsbus.app</string>
+
+    <string name="language_label">Lingua</string>
+    <string name="notification_prev">Precedente</string>
+    <string name="notification_next">Successivo</string>
+    <string name="notification_valid_until">Valido fino a %1$s</string>
+    <string name="nav_back">Indietro</string>
+</resources>

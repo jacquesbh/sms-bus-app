@@ -1,0 +1,69 @@
+<resources>
+    <string name="app_name">SMS Bus</string>
+    <string name="home_intro">Buy tickets in one tap. Choose a bus, pick quantity, and the SMS is sent automatically to %1$s.</string>
+    <string name="pill_sms_paid">Paid SMS</string>
+    <string name="pill_no_account">No account</string>
+    <string name="pill_fast">Fast</string>
+
+    <string name="section_favorites">Favorites</string>
+    <string name="section_all_buses">All buses</string>
+
+    <string name="menu_title">Menu</string>
+    <string name="menu_legal">Legal notice</string>
+    <string name="menu_privacy">Personal data</string>
+    <string name="menu_about">About</string>
+    <string name="menu_faq">FAQ</string>
+
+    <string name="permission_prompt">Allow SMS send and receive to buy tickets.</string>
+    <string name="permission_button">Allow</string>
+
+    <string name="error_sms_send">SMS send failed.</string>
+
+    <string name="tickets_title">Received tickets</string>
+    <string name="tickets_empty">No tickets yet.</string>
+    <string name="tickets_swipe_hint">Swipe to see all tickets</string>
+    <string name="tickets_remove_hint">Swipe up to remove a ticket</string>
+    <string name="ticket_bus_label">Bus %1$s</string>
+    <string name="ticket_sms_fallback">SMS ticket</string>
+    <string name="widget_empty">No favorites yet.</string>
+
+    <string name="ticket_viewer_title">Tickets</string>
+    <string name="ticket_present_hint">Show this ticket to the driver</string>
+
+    <string name="notification_prev">Previous</string>
+    <string name="notification_next">Next</string>
+    <string name="notification_valid_until">Valid until %1$s</string>
+
+    <string name="nav_back">Back</string>
+
+    <string name="sheet_title">Bus %1$s</string>
+    <string name="sheet_favorite_label">Favorite</string>
+    <string name="sheet_destination_title">Choose destination</string>
+    <string name="sheet_quantity_title">Number of tickets</string>
+    <string name="sheet_quantity_max">Max %1$d per send</string>
+    <string name="sheet_send_button">Send SMS</string>
+    <string name="sheet_permission_button">Allow SMS</string>
+
+    <string name="info_legal_title">Legal notice</string>
+    <string name="info_legal_body">This app sends SMS from your phone to a short code to buy tickets. It does not charge anything and does not process payments.</string>
+    <string name="info_privacy_title">Personal data</string>
+    <string name="info_privacy_body">No personal data is sent. Favorites and tickets are stored locally on your device.</string>
+    <string name="info_about_title">About</string>
+    <string name="info_about_body">SMS Bus was built to simplify buying tickets by SMS. It automates the message and shows replies full screen for inspection.</string>
+
+    <string name="faq_title">FAQ</string>
+    <string name="faq_q1">How long is the SMS ticket valid?</string>
+    <string name="faq_a1">The ticket is valid for 1 hour from the SMS reception.</string>
+    <string name="faq_q2">What does the app do exactly?</string>
+    <string name="faq_a2">It formats and sends the purchase SMS and displays the reply.</string>
+    <string name="faq_q3">Can I retrieve old tickets?</string>
+    <string name="faq_a3">Yes, they remain visible in the app unless you remove them.</string>
+    <string name="faq_q4">Who pays the tickets?</string>
+    <string name="faq_a4">The user pays via their mobile plan.</string>
+    <string name="faq_q5">How are tickets billed?</string>
+    <string name="faq_a5">The SMS is billed by your carrier according to the short code tariff.</string>
+    <string name="faq_q6">How to contact us?</string>
+    <string name="faq_a6">Contact: contact@smsbus.app</string>
+
+    <string name="language_label">Language</string>
+</resources>

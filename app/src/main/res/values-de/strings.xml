@@ -1,0 +1,67 @@
+<resources>
+    <string name="app_name">SMS Bus</string>
+    <string name="home_intro">Tickets mit einem Tip kaufen. Bus wahlen, Anzahl wahlen, SMS wird automatisch an %1$s gesendet.</string>
+    <string name="pill_sms_paid">SMS kostenpflichtig</string>
+    <string name="pill_no_account">Kein Konto</string>
+    <string name="pill_fast">Schnell</string>
+
+    <string name="section_favorites">Favoriten</string>
+    <string name="section_all_buses">Alle Busse</string>
+
+    <string name="menu_title">Menu</string>
+    <string name="menu_legal">Impressum</string>
+    <string name="menu_privacy">Personliche Daten</string>
+    <string name="menu_about">Uber</string>
+    <string name="menu_faq">FAQ</string>
+
+    <string name="permission_prompt">SMS senden und empfangen erlauben, um Tickets zu kaufen.</string>
+    <string name="permission_button">Erlauben</string>
+
+    <string name="error_sms_send">SMS konnte nicht gesendet werden.</string>
+
+    <string name="tickets_title">Empfangene Tickets</string>
+    <string name="tickets_empty">Noch keine Tickets.</string>
+    <string name="tickets_swipe_hint">Wischen, um alle Tickets zu sehen</string>
+    <string name="tickets_remove_hint">Nach oben wischen, um ein Ticket zu entfernen</string>
+    <string name="ticket_bus_label">Bus %1$s</string>
+    <string name="ticket_sms_fallback">SMS Ticket</string>
+    <string name="widget_empty">Keine Favoriten.</string>
+
+    <string name="ticket_viewer_title">Tickets</string>
+    <string name="ticket_present_hint">Ticket dem Fahrer zeigen</string>
+
+    <string name="sheet_title">Bus %1$s</string>
+    <string name="sheet_favorite_label">Favorit</string>
+    <string name="sheet_destination_title">Ziel wahlen</string>
+    <string name="sheet_quantity_title">Anzahl Tickets</string>
+    <string name="sheet_quantity_max">Max %1$d pro Sendung</string>
+    <string name="sheet_send_button">SMS senden</string>
+    <string name="sheet_permission_button">SMS erlauben</string>
+
+    <string name="info_legal_title">Impressum</string>
+    <string name="info_legal_body">Diese App sendet SMS von Ihrem Telefon an eine Kurznummer, um Tickets zu kaufen. Sie berechnet nichts und verarbeitet keine Zahlungen.</string>
+    <string name="info_privacy_title">Personliche Daten</string>
+    <string name="info_privacy_body">Keine personlichen Daten werden gesendet. Favoriten und Tickets werden lokal auf Ihrem Geraet gespeichert.</string>
+    <string name="info_about_title">Uber</string>
+    <string name="info_about_body">SMS Bus vereinfacht den Ticketkauf per SMS. Die Nachricht wird automatisch gesendet und die Antwort wird im Vollbild angezeigt.</string>
+
+    <string name="faq_title">FAQ</string>
+    <string name="faq_q1">Wie lange ist das SMS Ticket gultig?</string>
+    <string name="faq_a1">Das Ticket ist 1 Stunde ab Empfang der SMS gultig.</string>
+    <string name="faq_q2">Was macht die App genau?</string>
+    <string name="faq_a2">Sie formatiert und sendet die Kauf SMS und zeigt die Antwort an.</string>
+    <string name="faq_q3">Kann ich alte Tickets wiederfinden?</string>
+    <string name="faq_a3">Ja, sie bleiben in der App sichtbar, bis Sie sie entfernen.</string>
+    <string name="faq_q4">Wer bezahlt die Tickets?</string>
+    <string name="faq_a4">Der Nutzer bezahlt uber seinen Mobilfunkvertrag.</string>
+    <string name="faq_q5">Wie werden Tickets abgerechnet?</string>
+    <string name="faq_a5">Die SMS wird von Ihrem Anbieter gemaess dem Kurznummer Tarif abgerechnet.</string>
+    <string name="faq_q6">Wie kann man uns kontaktieren?</string>
+    <string name="faq_a6">Kontakt: contact@smsbus.app</string>
+
+    <string name="language_label">Sprache</string>
+    <string name="notification_prev">Zuruck</string>
+    <string name="notification_next">Weiter</string>
+    <string name="notification_valid_until">Gultig bis %1$s</string>
+    <string name="nav_back">Zuruck</string>
+</resources>
